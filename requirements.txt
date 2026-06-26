@@ -1,0 +1,2 @@
+# pip で入れるもの (GUI の PyGObject/gi は apt の python3-gi を使用)
+pynput>=1.7

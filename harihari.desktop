@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Harihari
+Comment=harihari — クリップボードマネージャ (Ctrl 二回タップ)
+Exec=harihari
+Icon=edit-paste
+Terminal=false
+Categories=Utility;
+X-GNOME-Autostart-enabled=true

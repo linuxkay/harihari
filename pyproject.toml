@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "harihari"
+version = "0.1.0"
+description = "harihari — Linux クリップボードマネージャ (Ctrl 二回タップ + 検索ボックス)"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+# 注意: PyGObject(gi) は apt の python3-gi を使うため、ここには含めない。
+dependencies = ["pynput>=1.7"]
+
+[project.scripts]
+harihari = "harihari.main:main"
+
+[tool.setuptools]
+packages = ["harihari"]

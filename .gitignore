@@ -1,0 +1,16 @@
+# ビルド成果物
+/build/
+/dist/
+*.deb
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# エディタ / OS
+*.swp
+.vscode/
+.idea/
+.DS_Store
