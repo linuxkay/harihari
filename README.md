@@ -4,6 +4,10 @@
 立ち上がる、Linux 向けクリップボードマネージャです。
 （Windows の Clibor の操作感に着想を得ています）
 
+<p align="center">
+  <img src="docs/harihari.png" alt="Harihari のスクリーンショット" width="500">
+</p>
+
 ## 特長
 - ⌨️ **Ctrl 二回タップで起動**（X11 セッション）
 - 🔍 **検索ボックス** … 入力するだけで履歴を絞り込み
